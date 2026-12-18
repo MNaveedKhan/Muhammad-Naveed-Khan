@@ -52,7 +52,7 @@ Featured Engineering Areas
 Connect
 
 - LinkedIn: https://www.linkedin.com/in/muhammad-naveed-khan-a39127165/
-- GitHub: "MuhammadNaveedKhan" (https://github.com/MuhammadNaveedKhan)
+- GitHub: "MuhammadNaveedKhan" (https://github.com/MNaveedKhan/)
 
 ---
 
